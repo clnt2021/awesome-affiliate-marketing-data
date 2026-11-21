@@ -1,0 +1,12 @@
+name: "Odoo"
+description: "Open-source ERP suite with affiliate and partner management modules available in the Community edition. It can be self-hosted or used as a cloud service. Open Source (LGPL)."
+source_url: "https://www.odoo.com/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "erp"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.odoo.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.odoo.com/>\n- Repository: <https://github.com/odoo/odoo>\n\nLicense: LGPL.\n"
+updated_at: "2026-11-21 09:40"

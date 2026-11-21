@@ -1,0 +1,54 @@
+- id: saas
+  name: "SaaS"
+- id: stripe
+  name: "Stripe"
+- id: paddle
+  name: "Paddle"
+- id: api
+  name: "API"
+- id: paid
+  name: "Paid"
+- id: partner-management
+  name: "Partner Management"
+- id: enterprise
+  name: "Enterprise"
+- id: partnerships
+  name: "Partnerships"
+- id: e-commerce
+  name: "E-commerce"
+- id: shopify
+  name: "Shopify"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: referral
+  name: "Referral"
+- id: viral-marketing
+  name: "Viral Marketing"
+- id: links
+  name: "Links"
+- id: small-business
+  name: "Small Business"
+- id: attribution
+  name: "Attribution"
+- id: affiliate-network
+  name: "Affiliate Network"
+- id: cpa
+  name: "CPA"
+- id: loyalty
+  name: "Loyalty"
+- id: freemium
+  name: "Freemium"
+- id: open-source
+  name: "Open Source"
+- id: erp
+  name: "ERP"
+- id: marketing-automation
+  name: "Marketing Automation"
+- id: gpl
+  name: "GPL"
+- id: wordpress
+  name: "WordPress"
+- id: woocommerce
+  name: "WooCommerce"
+- id: crm
+  name: "CRM"
